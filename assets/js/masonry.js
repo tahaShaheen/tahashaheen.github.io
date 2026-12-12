@@ -1,1 +1,1 @@
-$(document).ready(function(){var r=$(".grid").masonry({gutter:10,horizontalOrder:!0,itemSelector:".grid-item"});r.imagesLoaded().progress(function(){r.masonry("layout")})});
+$(document).ready(function(){var e=$(".grid").masonry({gutter:10,horizontalOrder:!0,itemSelector:".grid-item"});if(e.imagesLoaded().progress(function(){e.masonry("layout")}),"undefined"!=typeof ResizeObserver){var n,r=new ResizeObserver(function(){cancelAnimationFrame(n),n=requestAnimationFrame(function(){e.masonry("layout")})});e.find(".grid-item").each(function(){r.observe(this)})}});
