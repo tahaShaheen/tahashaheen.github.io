@@ -780,15 +780,6 @@ footer.sticky-bottom {
       margin: 0;
     }
 
-    figure a {
-      display: block;
-
-      &:focus-visible {
-        outline: 3px solid var(--global-theme-color);
-        outline-offset: -3px;
-      }
-    }
-
     img {
       display: block;
       width: 100%;
@@ -803,23 +794,6 @@ footer.sticky-bottom {
 
   .robot-card-text {
     grid-column: 1 / -1;
-  }
-
-  .robot-gallery-label {
-    position: absolute;
-    right: 0.8rem;
-    bottom: 0.8rem;
-    padding: 0.35rem 0.65rem;
-    border-radius: 999px;
-    background: var(--global-bg-color);
-    color: var(--global-theme-color);
-    font-size: 0.7rem;
-    font-weight: 600;
-    pointer-events: none;
-
-    span {
-      color: inherit;
-    }
   }
 
   .robot-card-body {

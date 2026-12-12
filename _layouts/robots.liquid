@@ -3,37 +3,18 @@ layout: page
 ---
 <div class="robots-grid">
   {% for profile in page.profiles %}
-    {% assign gallery_id = profile.name | slugify %}
-    <article class="robot-card{% unless profile.images %} robot-card-text{% endunless %}" id="{{ gallery_id }}">
+    {% assign robot_id = profile.name | slugify %}
+    <article class="robot-card{% unless profile.images %} robot-card-text{% endunless %}" id="{{ robot_id }}">
       {% if profile.images %}
         <div class="robot-card-media" style="--robot-thumbnail-position: {{ profile.thumbnail_position | default: '50% 50%' }}; --robot-thumbnail-scale: {{ profile.thumbnail_scale | default: 1 }};">
-          {% for item in profile.images %}
-            {% assign item_path = item.url | default: item %}
-            {% assign item_type = item.type | default: 'image' %}
-            {% if forloop.first %}
-              {% if profile.original_thumbnail %}
-                <figure>
-                  <a href="{{ item_path | relative_url }}" data-gallery="{{ gallery_id }}" data-caption="{{ item.caption | escape }}" data-type="{{ item_type }}">
-                    <img src="{{ item_path | relative_url }}" alt="{{ profile.name | escape }}" loading="lazy" decoding="async">
-                  </a>
-                </figure>
-              {% else %}
-                {% include figure.liquid
-                  path=item_path
-                  link=item_path
-                  sizes="(min-width: 576px) 380px, 95vw"
-                  alt=profile.name
-                  gallery=gallery_id
-                  data-caption=item.caption
-                  data-type=item_type
-                %}
-              {% endif %}
-            {% else %}
-              <a href="{{ item_path | relative_url }}" data-gallery="{{ gallery_id }}" data-caption="{{ item.caption | escape }}" data-type="{{ item_type }}" hidden></a>
-            {% endif %}
-          {% endfor %}
-          {% if profile.images.size > 1 %}
-            <span class="robot-gallery-label" aria-hidden="true">View gallery <span>&#8599;</span></span>
+          {% assign item = profile.images.first %}
+          {% assign item_path = item.url | default: item %}
+          {% if profile.original_thumbnail %}
+            <figure>
+              <img src="{{ item_path | relative_url }}" alt="{{ profile.name | escape }}" loading="lazy" decoding="async">
+            </figure>
+          {% else %}
+            {% include figure.liquid path=item_path sizes="(min-width: 576px) 380px, 95vw" alt=profile.name %}
           {% endif %}
         </div>
       {% endif %}

@@ -4,7 +4,6 @@ permalink: /robots/
 title: robots
 description: "Robots I have worked with"
 nav: true
-gallery: true
 nav_order: 5
 banners:
   - image: assets/img/robots/banners/kyoto-lab.jpg
@@ -28,9 +27,6 @@ profiles:
     images:
     - url: /assets/img/robots/ur5/ur5.jpg
       caption: "UR5 arm and gripper in the lab."
-    - url: /assets/video/robots/ur5/pendulum.mp4 # for local video
-      type: video
-      caption: "Working on the LLM as a Model Optimizer in Model Predictive Control project."
 
   - name: NAO V6
     content: I led a capstone team in bringing four NAO V6 humanoid robots back online at the [CRS Lab](https://crslabasu.github.io/), as part of our [robot restoration project](/projects/crs_robot_restoration).
@@ -81,8 +77,6 @@ profiles:
     images:
     - url: /assets/img/robots/robosapien/laptop_and_sapien.jpg
       caption: "OpenPose running with Robosapien."
-    - url: /assets/img/robots/robosapien/imitation.jpg
-      caption: "Robosapien copying a pose."
 
   - name: Robo-Chotu
     content: Robo-Chotu, a low-cost social robot. This was originally my [undergraduate final year project](/projects/robochotu_fyp) and then later used in some funded [projects](/projects/). We build this from the ground up. I worked on this between 2017 and 2020.
