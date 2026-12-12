@@ -2,7 +2,7 @@
 layout: page
 title: Feedback Pitfall in Reward Learning
 description: On how dynamics misconceptions impact human feedback
-img: assets/img/projects/work/2026_ijcai_reward_learning/T_correct_2.png
+img: assets/img/projects/work/2026_ijcai_reward_learning/elfie-upscaled.png
 importance: 1
 category: work
 year: 2026
