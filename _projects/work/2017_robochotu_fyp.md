@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Social Robot, Robo-Chotu
-description: Undergraduate final year project at NED University
+title: Meet Robo-Chotu
+description: A social robot that greets people, hosts events, and interacts with children on the autism spectrum
 img: assets/img/projects/work/2017_robochotu_fyp/cover.jpg
 importance: 6
 category: work
+year: 2017
 permalink: /projects/robochotu_fyp
 ---
 

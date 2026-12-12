@@ -5,6 +5,7 @@ description: Served coffee and told stories
 img: assets/img/extra_curriculars/cultural_exchange/2023_sekai_cafe/cover.png
 importance: 8
 category: Cultural Exchange
+year: 2023
 permalink: /extra_curriculars/cultural_exchange/sekai_cafe
 ---
 

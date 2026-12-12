@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Critical Pitfall in Reward Learning from Human Feedback
+title: Feedback Pitfall in Reward Learning
 description: On how dynamics misconceptions impact human feedback
 img: assets/img/projects/work/2026_ijcai_reward_learning/T_correct_2.png
-importance: 0
+importance: 1
 category: work
+year: 2026
 display: true
 related_publications: true
 permalink: /projects/critical_pitfall_reward_learning

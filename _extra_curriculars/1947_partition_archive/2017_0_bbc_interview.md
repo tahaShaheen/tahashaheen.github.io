@@ -5,6 +5,7 @@ description: "Documentary: Pakistan, Partition And The Present"
 img: assets/img/extra_curriculars/1947_partition_archive/2017_0_bbc_interview/cover.jpg
 importance: 3
 category: 1947 Partition Archive
+year: 2017
 permalink: /extra_curriculars/1947_partition_archive/bbc_interview
 buttons:
   - text: "📖 Read SUMMARY of documentary"

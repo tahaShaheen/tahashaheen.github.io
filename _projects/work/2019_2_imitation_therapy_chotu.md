@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Robot for Imitation Therapy
+title: Imitation Therapy
 description: Children with ASD copied robot arm movements and vice versa
 img: assets/img/projects/work/2019_2_imitation_therapy_chotu/cover.jpg
 importance: 4
 category: work
+year: 2019
 permalink: /projects/imitation_therapy_tool
 ---
 

@@ -5,6 +5,7 @@ description: Sukkur
 img: assets/img/extra_curriculars/1947_partition_archive/2017_2_vop_sukkur/cover.jpg
 importance: 7
 category: 1947 Partition Archive
+year: 2017
 permalink: /extra_curriculars/1947_partition_archive/voices_of_partition_sukkur
 button:
   text: "Read news article"

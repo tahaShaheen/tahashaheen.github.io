@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Low-Moral Actions in Avatar Robots
-description: Masters research project at HRI Lab, Kyoto University
+title: Misusing Avatar Robots
+description: How anonymous operators could misuse avatar robots, and ways to prevent it
 img: /assets/img/projects/work/2023_low_moral_actions/cover.png
 importance: 1
 category: work
+year: 2024
 related_publications: true
 permalink: /projects/low_moral_actions
 buttons:

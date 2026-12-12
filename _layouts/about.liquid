@@ -2,22 +2,25 @@
 layout: default
 ---
 <!-- about.html -->
-<div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
-      {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
+<div class="post about-page">
+  <div class="about-hero">
+    <header class="post-header about-heading">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      <p class="about-statement">{{ page.subtitle }}</p>
+    </header>
+  </div>
 
-  <article>
+  <div class="about-intro">
+    <div class="about-copy">{{ content }}</div>
     {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}" style="margin-left: 2rem; margin-bottom: 1rem;">
+      <div class="profile about-profile">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% if page.profile.image_circular %}
@@ -26,21 +29,20 @@ layout: default
             {% assign profile_image_class = 'img-fluid z-depth-1
       rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
+          {% assign sizes = '210px' %}
           {%
-            include figure.liquid path = profile_image_path class = profile_image_class sizes = sizes alt = page.profile.image
+            include figure.liquid path = profile_image_path class = profile_image_class sizes = sizes alt = "Taha Shaheen"
             cache_bust = true
           %}
         {% endif %}
         {% if page.profile.more_info %}
-          <div class="more-info" style="text-align: center;">{{ page.profile.more_info }}</div>
+          <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
       </div>
     {% endif %}
+  </div>
 
-    <div class="clearfix">{{ content }}</div>
-
+  <article>
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
       <h2>

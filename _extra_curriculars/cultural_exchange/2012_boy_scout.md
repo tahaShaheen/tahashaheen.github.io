@@ -5,6 +5,7 @@ description: 2009 to 2012, Pak-India Special Integration Camps
 img: assets/img/extra_curriculars/cultural_exchange/2012_boy_scout/cover.jpg
 importance: 10
 category: Cultural Exchange
+year: 2012
 permalink: /extra_curriculars/cultural_exchange/boy_scout
 ---
 

@@ -5,6 +5,7 @@ description: I found and recorded 83 oral histories and life stories
 img: assets/img/extra_curriculars/1947_partition_archive/2016_oha/cover.jpg
 importance: 1
 category: 1947 Partition Archive
+year: 2016
 permalink: /extra_curriculars/1947_partition_archive/oral_history_apprentice
 ---
 

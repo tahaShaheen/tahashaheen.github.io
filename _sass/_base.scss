@@ -61,6 +61,86 @@ table.table a {
   }
 }
 
+.about-page {
+  .about-hero {
+    margin-bottom: 1.5rem;
+  }
+
+  .about-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    align-items: start;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .about-heading {
+    margin-bottom: 0;
+  }
+
+  .post-title {
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+    letter-spacing: -0.04em;
+  }
+
+  .about-statement {
+    max-width: 30rem;
+    margin-bottom: 0;
+    font-size: 1.75rem;
+    font-weight: 400;
+    line-height: 1.35;
+    letter-spacing: -0.025em;
+
+    span {
+      color: var(--global-theme-color);
+    }
+  }
+
+  .about-profile {
+    width: 210px;
+
+    figure {
+      margin-bottom: 1rem;
+    }
+
+    .more-info {
+      text-align: center;
+      font-size: 0.75rem;
+      line-height: 1.8;
+
+      a {
+        display: block;
+      }
+    }
+  }
+
+  .about-bio {
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      font-weight: 300;
+    }
+  }
+
+  @media (max-width: 575px) {
+    .about-statement {
+      font-size: 1.5rem;
+    }
+
+    .about-intro {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .about-profile {
+      width: 170px;
+      justify-self: center;
+    }
+
+  }
+}
+
 .table-dark {
   background-color: transparent;
   &.table-bordered {
@@ -630,6 +710,18 @@ footer.sticky-bottom {
     }
   }
 
+  .project-year {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background-color: var(--global-theme-color);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
   .grid-sizer,
   .grid-item {
     width: 250px;
@@ -643,6 +735,121 @@ footer.sticky-bottom {
     margin-top: 2rem;
     margin-bottom: 1rem;
     text-align: right;
+  }
+}
+
+.robots-banners {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 3fr);
+  width: 100%;
+
+  figure {
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.robots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+
+  .robot-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--global-text-color) 15%, var(--global-bg-color));
+    border-radius: 10px;
+    background: var(--global-card-bg-color);
+  }
+
+  .robot-card-media {
+    position: relative;
+    overflow: hidden;
+    background: var(--global-code-bg-color);
+
+    figure {
+      margin: 0;
+    }
+
+    figure a {
+      display: block;
+
+      &:focus-visible {
+        outline: 3px solid var(--global-theme-color);
+        outline-offset: -3px;
+      }
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: var(--robot-thumbnail-position);
+      transform: scale(var(--robot-thumbnail-scale));
+      transform-origin: var(--robot-thumbnail-position);
+    }
+  }
+
+  .robot-card-text {
+    grid-column: 1 / -1;
+  }
+
+  .robot-gallery-label {
+    position: absolute;
+    right: 0.8rem;
+    bottom: 0.8rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 999px;
+    background: var(--global-bg-color);
+    color: var(--global-theme-color);
+    font-size: 0.7rem;
+    font-weight: 600;
+    pointer-events: none;
+
+    span {
+      color: inherit;
+    }
+  }
+
+  .robot-card-body {
+    padding: 1.25rem;
+
+    h2 {
+      margin: 0 0 0.7rem;
+      font-size: 1.3rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: color-mix(in srgb, var(--global-text-color) 78%, var(--global-bg-color));
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    a strong,
+    a em {
+      color: inherit;
+    }
+  }
+
+  @media (max-width: 575px) {
+    grid-template-columns: 1fr;
   }
 }
 

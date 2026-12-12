@@ -5,6 +5,7 @@ description: Took Japanese students on tours
 img: assets/img/extra_curriculars/cultural_exchange/2021_tour_guide_kyoto/cover.png
 importance: 9
 category: Cultural Exchange
+year: 2021
 permalink: /extra_curriculars/cultural_exchange/tour_guide_kyoto
 ---
 

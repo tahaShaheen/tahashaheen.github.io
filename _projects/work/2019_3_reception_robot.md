@@ -5,6 +5,7 @@ description: Robot that recognized office employees and guests and learned new f
 img: assets/img/projects/work/2019_3_reception_robot/cover.png
 importance: 2
 category: work
+year: 2019
 permalink: /projects/reception_robot
 ---
 

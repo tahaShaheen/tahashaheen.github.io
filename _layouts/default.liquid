@@ -17,6 +17,9 @@
   {% include header.liquid %}
 
   <!-- Content -->
+  {% if page.layout == 'robots' and page.banners %}
+    {% include robot-banners.liquid %}
+  {% endif %}
   <div class="container mt-5">
     {% if page.toc and page.toc.sidebar %}
     {% if page.toc.sidebar == 'right' %}

@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Robot as Emotion Communication Tool
+title: Emotion Communication Tool
 description: Children with ASD identified robot emotions that matched situations
 img: assets/img/projects/work/2019_1_emotion_communication_chotu/cover.jpg
 importance: 3
 category: work
+year: 2019
 permalink: /projects/emotion_communication_tool
 
 ---

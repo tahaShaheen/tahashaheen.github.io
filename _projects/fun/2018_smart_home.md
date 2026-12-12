@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Smart Home Control
+title: Remote-Controlled Room
 description: Connected AC and fan to internet
 img: assets/img/projects/fun/2018_smart_home/cover.jpg
 importance: 4
 category: fun
+year: 2018
 permalink: /projects/fun/smart_home
 ---
 

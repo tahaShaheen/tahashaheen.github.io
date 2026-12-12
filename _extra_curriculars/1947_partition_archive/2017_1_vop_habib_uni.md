@@ -5,6 +5,7 @@ description: Habib University, Karachi
 img: assets/img/extra_curriculars/1947_partition_archive/2017_1_vop_habib_uni/cover.jpg
 importance: 6
 category: 1947 Partition Archive
+year: 2017
 permalink: /extra_curriculars/1947_partition_archive/voices_of_partition_habib_uni
 button:
   text: "Read news article"

@@ -5,6 +5,7 @@ description: My grandmother's story of migration
 img: assets/img/extra_curriculars/1947_partition_archive/2018_express_tribune/cover.jpg
 importance: 8
 category: 1947 Partition Archive
+year: 2018
 permalink: /extra_curriculars/1947_partition_archive/express_tribune
 button:
   text: "Read the story here"

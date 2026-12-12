@@ -1,10 +1,11 @@
 ---
 layout: page
-title: Robo-Chotu, National Center of AI, NED University
+title: Chotu at NCAI
 description: Video explaining the features of Chotu
 img: assets/img/projects/media/2020_1_ncl_robochotu_video/cover.jpg
 importance: 4
 category: media
+year: 2020
 permalink: /projects/media/ncai_robochotu_video
 ---
 

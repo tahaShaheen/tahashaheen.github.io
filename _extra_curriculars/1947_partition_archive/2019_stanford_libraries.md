@@ -5,6 +5,7 @@ description: One of my stories featured in collection "Survivors and their Memor
 img: assets/img/extra_curriculars/1947_partition_archive/2019_stanford_libraries/cover.jpg
 importance: 9
 category: 1947 Partition Archive
+year: 2019
 permalink: /extra_curriculars/1947_partition_archive/stanford_libraries
 button:
   text: "Read the interview here"

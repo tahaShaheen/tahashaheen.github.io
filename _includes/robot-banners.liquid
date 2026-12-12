@@ -1,0 +1,5 @@
+<div class="robots-banners">
+  {% for banner in page.banners %}
+    {% include figure.liquid path=banner.image alt=banner.alt sizes="50vw" %}
+  {% endfor %}
+</div>

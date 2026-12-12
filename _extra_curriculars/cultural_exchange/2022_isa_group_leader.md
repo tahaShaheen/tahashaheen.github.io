@@ -5,6 +5,7 @@ description: Taught English presentation and speaking
 img: assets/img/extra_curriculars/cultural_exchange/2022_isa_group_leader/cover.jpg
 importance: 7
 category: Cultural Exchange
+year: 2022
 permalink: /extra_curriculars/cultural_exchange/isa_group_leader
 ---
 
