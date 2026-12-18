@@ -9,12 +9,15 @@ layout: page
         <div class="robot-card-media" style="--robot-thumbnail-position: {{ profile.thumbnail_position | default: '50% 50%' }}; --robot-thumbnail-scale: {{ profile.thumbnail_scale | default: 1 }};">
           {% assign item = profile.images.first %}
           {% assign item_path = item.url | default: item %}
+          {% assign full_image_url = item_path | relative_url %}
           {% if profile.original_thumbnail %}
             <figure>
-              <img src="{{ item_path | relative_url }}" alt="{{ profile.name | escape }}" loading="lazy" decoding="async">
+              <a href="{{ full_image_url }}" aria-label="View full image of {{ profile.name | escape }}">
+                <img src="{{ full_image_url }}" alt="{{ profile.name | escape }}" loading="lazy" decoding="async">
+              </a>
             </figure>
           {% else %}
-            {% include figure.liquid path=item_path sizes="(min-width: 576px) 380px, 95vw" alt=profile.name %}
+            {% include figure.liquid path=item_path link=full_image_url sizes="(min-width: 576px) 380px, 95vw" alt=profile.name %}
           {% endif %}
         </div>
       {% endif %}

@@ -16,7 +16,7 @@ profiles:
     original_thumbnail: true
     thumbnail_position: 50% 100%
     images:
-      - url: /assets/img/robots/go2/pendulum.jpg
+      - url: /assets/img/robots/go2/pendulum-v2.jpg
         caption: "Pendulum mounted on the back of the Unitree Go2."
 
   - name: Universal Robots UR5
