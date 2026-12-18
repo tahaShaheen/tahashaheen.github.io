@@ -49,6 +49,7 @@ profiles:
     original_thumbnail: true
     images:
       - url: /assets/img/robots/movo/thumbnail.png
+        full_image: /assets/img/robots/movo/team.png
         caption: Kinova MOVO.
 
   - name: Robovie

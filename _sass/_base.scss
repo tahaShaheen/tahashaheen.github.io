@@ -681,6 +681,37 @@ footer.sticky-bottom {
   }
 }
 
+.robot-image-viewer {
+  padding: 0;
+  border: 0;
+  max-width: 90vw;
+  max-height: 90vh;
+  background: transparent;
+  overflow: visible;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+  }
+
+  img {
+    display: block;
+    max-width: 90vw;
+    max-height: 90vh;
+    object-fit: contain;
+  }
+
+  button {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+}
+
 // Projects
 
 .projects {
